@@ -4,7 +4,7 @@ Sitio de presentación para **Autos Las Torres**, agencia de autos seminuevos ub
 
 ## Descripción
 
-Ofrecemos una amplia seleccion de vehículos seminuevos con financiamiento flexible, mantenimiento preventivo gratuito y garantía de satisfación.
+Ofrecemos una amplia selección de vehículos seminuevos con financiamiento flexible, mantenimiento preventivo gratuito y garantía de satisfacción.
 
 ## Tecnologías
 
@@ -20,4 +20,4 @@ Ofrecemos una amplia seleccion de vehículos seminuevos con financiamiento flexi
 
 ## Contacto
 
-Para más informacion visita [autoslastorres.com](https://autoslastorres.com) o escríbenos a contacto@autoslastorres.com
+Para más información visita [autoslastorres.com](https://autoslastorres.com) o escríbenos a contacto@autoslastorres.com
